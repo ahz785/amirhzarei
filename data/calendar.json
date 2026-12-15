@@ -1,0 +1,321 @@
+{
+ "updated": "2026-10-24",
+ "f1": [
+  {
+   "en": "United States Grand Prix",
+   "fa": "گرندپری آمریکا",
+   "place": {
+    "en": "Austin, USA",
+    "fa": "آستین، آمریکا"
+   },
+   "utc": "2026-10-25T20:00:00Z"
+  },
+  {
+   "en": "Mexico City Grand Prix",
+   "fa": "گرندپری مکزیکوسیتی",
+   "place": {
+    "en": "Mexico City, Mexico",
+    "fa": "مکزیکوسیتی، مکزیک"
+   },
+   "utc": "2026-11-01T20:00:00Z"
+  },
+  {
+   "en": "São Paulo Grand Prix",
+   "fa": "گرندپری سائوپائولو",
+   "place": {
+    "en": "São Paulo, Brazil",
+    "fa": "سائوپائولو، برزیل"
+   },
+   "utc": "2026-11-08T17:00:00Z"
+  },
+  {
+   "en": "Las Vegas Grand Prix",
+   "fa": "گرندپری لاس‌وگاس",
+   "place": {
+    "en": "Las Vegas, USA",
+    "fa": "لاس‌وگاس، آمریکا"
+   },
+   "utc": "2026-11-22T04:00:00Z"
+  },
+  {
+   "en": "Qatar Grand Prix",
+   "fa": "گرندپری قطر",
+   "place": {
+    "en": "Lusail, Qatar",
+    "fa": "لوسیل، قطر"
+   },
+   "utc": "2026-11-29T16:00:00Z"
+  },
+  {
+   "en": "Abu Dhabi Grand Prix",
+   "fa": "گرندپری ابوظبی",
+   "place": {
+    "en": "Abu Dhabi, UAE",
+    "fa": "ابوظبی، امارات"
+   },
+   "utc": "2026-12-06T13:00:00Z"
+  }
+ ],
+ "barca": [
+  {
+   "date": "2026-10-25",
+   "utc": "2026-10-25T20:00:00Z",
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Real Madrid",
+    "fa": "رئال مادرید"
+   },
+   "home": true
+  },
+  {
+   "date": "2026-10-31",
+   "utc": "2026-10-31T20:00:00Z",
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Alavés",
+    "fa": "آلاوس"
+   },
+   "home": true
+  },
+  {
+   "date": "2026-11-03",
+   "utc": "2026-11-03T20:00:00Z",
+   "comp": {
+    "en": "Champions League",
+    "fa": "لیگ قهرمانان"
+   },
+   "opp": {
+    "en": "Aston Villa",
+    "fa": "استون ویلا"
+   },
+   "home": true
+  },
+  {
+   "date": "2026-11-08",
+   "utc": "2026-11-08T20:00:00Z",
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Atlético Madrid",
+    "fa": "اتلتیکو مادرید"
+   },
+   "home": false
+  },
+  {
+   "date": "2026-11-22",
+   "utc": "2026-11-22T13:00:00Z",
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Villarreal",
+    "fa": "ویارئال"
+   },
+   "home": true
+  },
+  {
+   "date": "2026-11-25",
+   "utc": "2026-11-25T17:45:00Z",
+   "comp": {
+    "en": "Champions League",
+    "fa": "لیگ قهرمانان"
+   },
+   "opp": {
+    "en": "Sabah",
+    "fa": "صباح"
+   },
+   "home": false
+  },
+  {
+   "date": "2026-11-29",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Deportivo de La Coruña",
+    "fa": "دپورتیوو لاکرونیا"
+   },
+   "home": false
+  },
+  {
+   "date": "2026-12-06",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Celta de Vigo",
+    "fa": "سلتا ویگو"
+   },
+   "home": true
+  },
+  {
+   "date": "2026-12-08",
+   "utc": "2026-12-08T20:00:00Z",
+   "comp": {
+    "en": "Champions League",
+    "fa": "لیگ قهرمانان"
+   },
+   "opp": {
+    "en": "Manchester City",
+    "fa": "منچسترسیتی"
+   },
+   "home": true
+  },
+  {
+   "date": "2026-12-13",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Málaga",
+    "fa": "مالاگا"
+   },
+   "home": false
+  },
+  {
+   "date": "2026-12-20",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Real Sociedad",
+    "fa": "رئال سوسیداد"
+   },
+   "home": true
+  },
+  {
+   "date": "2027-01-03",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Espanyol",
+    "fa": "اسپانیول"
+   },
+   "home": false
+  },
+  {
+   "date": "2027-01-10",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Osasuna",
+    "fa": "اوساسونا"
+   },
+   "home": false
+  },
+  {
+   "date": "2027-01-17",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Elche",
+    "fa": "التچه"
+   },
+   "home": true
+  },
+  {
+   "date": "2027-01-20",
+   "utc": "2027-01-20T20:00:00Z",
+   "comp": {
+    "en": "Champions League",
+    "fa": "لیگ قهرمانان"
+   },
+   "opp": {
+    "en": "Sporting Lisbon",
+    "fa": "اسپورتینگ لیسبون"
+   },
+   "home": false
+  },
+  {
+   "date": "2027-01-24",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Alavés",
+    "fa": "آلاوس"
+   },
+   "home": false
+  },
+  {
+   "date": "2027-01-27",
+   "utc": "2027-01-27T20:00:00Z",
+   "comp": {
+    "en": "Champions League",
+    "fa": "لیگ قهرمانان"
+   },
+   "opp": {
+    "en": "Como 1907",
+    "fa": "کومو"
+   },
+   "home": true
+  },
+  {
+   "date": "2027-01-31",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Valencia",
+    "fa": "والنسیا"
+   },
+   "home": true
+  },
+  {
+   "date": "2027-02-02",
+   "utc": "2027-02-02T19:00:00Z",
+   "comp": {
+    "en": "Super Cup final",
+    "fa": "فینال سوپرکوپا"
+   },
+   "opp": {
+    "en": "Atlético Madrid",
+    "fa": "اتلتیکو مادرید"
+   },
+   "home": null
+  },
+  {
+   "date": "2027-02-07",
+   "utc": null,
+   "comp": {
+    "en": "La Liga",
+    "fa": "لالیگا"
+   },
+   "opp": {
+    "en": "Atlético Madrid",
+    "fa": "اتلتیکو مادرید"
+   },
+   "home": true
+  }
+ ]
+}
