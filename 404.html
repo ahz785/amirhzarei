@@ -10,39 +10,50 @@
   <style>
     /* self-contained on purpose: this file is served at any depth, so it can't rely on relative paths */
     @font-face{font-family:"Bricolage Grotesque";src:url("/fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");font-weight:200 800;font-display:swap}
-    @font-face{font-family:"Vazirmatn";src:url("/fonts/vazirmatn-arabic-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFC,U+200C-200E}
-    :root{color-scheme:dark;--bg:#050b1a;--ink:#eaf0ff;--ink2:#a9b6d6;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14)}
-    :root[data-theme="light"]{color-scheme:light;--bg:#eef3fb;--ink:#0b1633;--ink2:#44527a;--card:rgba(255,255,255,.7);--line:rgba(11,22,51,.12)}
-    @media (prefers-color-scheme:light){:root:not([data-theme]){color-scheme:light;--bg:#eef3fb;--ink:#0b1633;--ink2:#44527a;--card:rgba(255,255,255,.7);--line:rgba(11,22,51,.12)}}
+    @font-face{font-family:"Estedad";src:url("/fonts/estedad.woff2") format("woff2"),url("/fonts/estedad.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+    :root{color-scheme:dark;--bg:#061326;--ink:#e6f0ff;--ink2:#a9bcd8;--card:rgba(125,185,255,.07);--line:rgba(185,225,255,.09);--a2:#38bdf8;--a3:#4f8ff7;--a4:#60a5fa;--a5:#22d3ee;--snow-rgb:214,238,255;--snow-acc-rgb:214,238,255;--snow-shadow:rgba(0,8,25,.58)}
+    :root[data-theme="light"]{color-scheme:light;--bg:#eef5fd;--ink:#0b1b36;--ink2:#3f5475;--card:rgba(255,255,255,.62);--line:rgba(11,34,74,.09);--a2:#0284c7;--a3:#3b82f6;--a4:#60a5fa;--a5:#0891b2;--snow-rgb:135,170,215;--snow-acc-rgb:255,255,255;--snow-shadow:rgba(34,72,130,.32)}
+    @media (prefers-color-scheme:light){:root:not([data-theme]){color-scheme:light;--bg:#eef5fd;--ink:#0b1b36;--ink2:#3f5475;--card:rgba(255,255,255,.62);--line:rgba(11,34,74,.09);--a2:#0284c7;--a3:#3b82f6;--a4:#60a5fa;--a5:#0891b2;--snow-rgb:135,170,215;--snow-acc-rgb:255,255,255;--snow-shadow:rgba(34,72,130,.32)}}
     *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 "Bricolage Grotesque","Vazirmatn",system-ui,"Segoe UI",Tahoma,sans-serif;overflow:hidden;position:relative}
-    body::before,body::after{content:"";position:fixed;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);opacity:.5;z-index:-1}
-    body::before{background:#2f5bff;inset:-25vmax auto auto -15vmax}
-    body::after{background:#8b5cf6;inset:auto -20vmax -28vmax auto}
-    main{width:min(560px,100%);padding:2.4rem 2rem;text-align:center;border-radius:28px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
-    .code{margin:0;font-size:clamp(4.5rem,18vw,7.5rem);font-weight:800;line-height:1.05;letter-spacing:-.03em;background:linear-gradient(100deg,#1fd1f9,#2f5bff 35%,#8b5cf6 65%,#ff6b8b);-webkit-background-clip:text;background-clip:text;color:transparent}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 "Bricolage Grotesque","Estedad",system-ui,"Segoe UI",Tahoma,sans-serif;overflow-x:hidden;position:relative}
+    body::before,body::after{content:"";position:fixed;width:60vmax;height:60vmax;border-radius:50%;filter:blur(110px) saturate(.85);opacity:.3;z-index:-1}
+    body::before{background:#1d4ed8;inset:-25vmax auto auto -15vmax}
+    body::after{background:#0284c7;inset:auto -20vmax -28vmax auto}
+    .nf{position:relative;z-index:1;width:100%;display:grid;place-items:center;min-height:calc(100vh - 40px)}
+    .nf-in{width:min(560px,100%);padding:2.4rem 2rem;text-align:center;border-radius:28px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 70px -30px rgba(0,0,0,.45)}
+    .code{margin:0;font-size:clamp(4.5rem,18vw,7.5rem);font-weight:800;line-height:1.05;letter-spacing:-.03em;background:linear-gradient(100deg,#38bdf8,#2563eb 35%,#4f8ff7 65%,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent}
     svg{display:block;width:100%;height:56px;margin:.4rem 0 1rem;overflow:visible}
-    path{fill:none;stroke:#34e3a6;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px #34e3a6);stroke-dasharray:700;stroke-dashoffset:700;animation:draw 2.4s ease-out forwards}
+    path{fill:none;stroke:#22d3ee;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px #22d3ee);stroke-dasharray:700;stroke-dashoffset:700;animation:draw 2.4s ease-out forwards}
     @keyframes draw{to{stroke-dashoffset:0}}
     h1{margin:0 0 .3rem;font-size:1.5rem;line-height:1.35}
     p{margin:.2rem 0;color:var(--ink2)}
-    .fa{font-family:"Vazirmatn",system-ui,sans-serif;margin-top:.8rem}
+    .fa{font-family:"Estedad",system-ui,sans-serif;margin-top:.8rem}
     .btns{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.6rem}
     a.b{display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.3rem;border-radius:999px;font-weight:620;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--card);transition:transform .2s}
     a.b:hover{transform:translateY(-2px)}
-    a.p{color:#fff;border-color:transparent;background:linear-gradient(120deg,#2f5bff,#8b5cf6 55%,#ff6b8b)}
+    a.p{color:#fff;border-color:transparent;background:linear-gradient(120deg,#1d4ed8,#2563eb 55%,#0284c7)}
+    .cursor-glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:0;opacity:0;transition:opacity .6s,filter .4s;will-change:transform;
+      background:radial-gradient(circle,color-mix(in srgb,var(--a2) 11%,transparent) 0%,color-mix(in srgb,var(--a3) 5%,transparent) 45%,transparent 68%)}
+    .cursor-canvas{position:fixed;inset:0;z-index:30;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .8s}
+    body.cursor-ready .cursor-glow{opacity:1}
+    body.cursor-ready .cursor-canvas{opacity:.85}
+    body.cursor-hot .cursor-glow{filter:brightness(1.25) saturate(1.05)}
+    @media (hover:none),(pointer:coarse){.cursor-glow,.cursor-canvas{display:none}}
     @media (prefers-reduced-motion:reduce){path{animation:none;stroke-dashoffset:0}}
   </style>
+  <script src="/js/main.js" defer></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="67dc5333-a1b5-4b75-b592-1994e3d47d7d"></script>
 </head>
 <body>
-  <main>
-    <p class="code">404</p>
-    <svg viewBox="0 0 400 56" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 H110 L122 30 L132 6 L144 52 L152 20 L158 30 H400"/></svg>
-    <h1>This page doesn't exist. 🧭</h1>
-    <p>The link may be old or mistyped.</p>
-    <p class="fa" lang="fa" dir="rtl">این صفحه وجود ندارد. 🧭 شاید لینک قدیمی یا اشتباه باشد.</p>
-    <div class="btns"><a class="b p" href="/index.html">🏠 Home</a><a class="b" href="/fa/index.html" lang="fa" dir="rtl">🏠 صفحه‌ی اصلی</a></div>
+  <main class="nf">
+    <div class="nf-in glass">
+      <p class="code">404</p>
+      <svg viewBox="0 0 400 56" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 H110 L122 30 L132 6 L144 52 L152 20 L158 30 H400"/></svg>
+      <h1>This page doesn't exist.</h1>
+      <p>The link may be old or mistyped.</p>
+      <p class="fa" lang="fa" dir="rtl">این صفحه وجود ندارد. شاید لینک قدیمی یا اشتباه باشد.</p>
+      <div class="btns"><a class="b p" href="/index.html">Home</a><a class="b" href="/fa/index.html" lang="fa" dir="rtl">صفحه‌ی اصلی</a></div>
+    </div>
   </main>
 </body>
 </html>

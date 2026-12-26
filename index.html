@@ -9,8 +9,8 @@
   <link rel="alternate" hreflang="en" href="https://amirhzarei.ir/">
   <link rel="alternate" hreflang="fa" href="https://amirhzarei.ir/fa/">
   <link rel="alternate" hreflang="x-default" href="https://amirhzarei.ir/">
-  <meta name="theme-color" content="#eef3fb" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#050b1a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#eef5fd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#071426" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Amirhossein Zarei">
   <meta property="og:title" content="Amirhossein Zarei, medical student and web developer">
@@ -23,20 +23,21 @@
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem("az-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script>try{var k="az-lang",l=document.documentElement.lang,s=localStorage.getItem(k),o="fa/index.html";if(s?s!==l:(l==="en"&&/^fa/i.test(navigator.language||"")&&!location.hash))location.replace(o+location.search+location.hash)}catch(e){}</script>
   <link rel="stylesheet" href="css/style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Amirhossein Zarei","alternateName":"امیرحسین زارعی","url":"https://amirhzarei.ir/","jobTitle":"Medical student and web developer","sameAs":["https://github.com/ahz785","https://t.me/ahz_785","https://instagram.com/ahz_785","https://ble.ir/ahz_785","https://eitaa.com/ahz_785","https://www.linkedin.com/in/ahz785/"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Amirhossein Zarei","alternateName":"امیرحسین زارعی","url":"https://amirhzarei.ir/","jobTitle":"Medical student and web developer","telephone":"+989907949967","email":"amirhzarei785@gmail.com","sameAs":["https://github.com/ahz785","https://t.me/ahz_785","https://instagram.com/ahz_785","https://ble.ir/ahz_785","https://eitaa.com/ahz_785","https://www.linkedin.com/in/ahz785/"]}</script>
   <script src="js/main.js" defer></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="67dc5333-a1b5-4b75-b592-1994e3d47d7d"></script>
 </head>
-<body data-page="home">
+<body data-page="home" data-l-collapse="Collapse section" data-l-expand="Expand section" data-l-widgets-close="Close widgets" data-l-widgets-open="Show widgets">
 <a class="skip" href="#main">Skip to content</a>
-<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="aurora" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"></div>
 
 <header class="top" id="top">
   <div class="pill">
-    <a class="brand" href="index.html" aria-label="Amirhossein Zarei" title="Home">AZ</a>
-    <nav class="nav" aria-label="Main menu"><a href="work/index.html" data-nav="work">🧩 Work</a><a href="services/index.html" data-nav="services">🧰 Services</a><a href="index.html#skills" data-nav="skills">🛠️ Skills</a><a href="index.html#interests" data-nav="interests">❤️ Interests</a><a href="contact/index.html" data-nav="contact">✉️ Contact</a></nav>
+    <a class="brand" href="contact/index.html" aria-label="Amirhossein Zarei — contact me"><img src="images/profile.webp" alt="" width="40" height="40" decoding="async"></a>
+    <nav class="nav" aria-label="Main menu"><a href="index.html#about" data-nav="about">About</a><a href="work/index.html" data-nav="work">Work</a><a href="services/index.html" data-nav="services">Services</a><a href="index.html#skills" data-nav="skills">Skills</a><a href="index.html#interests" data-nav="interests">Interests</a><a href="contact/index.html" data-nav="contact">Contact</a></nav>
     <div class="tools">
       <button class="theme" type="button" data-theme-btn data-to-dark="Switch to the dark theme" data-to-light="Switch to the light theme" aria-label="Switch to the dark theme">🌓</button>
       <a class="lang" href="fa/index.html" hreflang="fa" lang="fa" title="مشاهده به فارسی">فارسی</a>
@@ -47,40 +48,73 @@
 <main id="main">
 
 <section class="hero" aria-labelledby="name">
-  <h1 id="name" class="grad"><span>Amirhossein</span> <span>Zarei</span></h1>
+  <div class="head-row hero-title-row">
+    <h1 id="name" class="grad"><span>Amirhossein</span> <span>Zarei</span></h1>
+    <button class="collapse-btn" type="button" data-collapse aria-expanded="true" aria-label="Collapse section" title="Collapse section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
   <p class="lead">I'm a medical student, and I also design and build websites. 🩺💻</p>
   <p class="btns">
-    <a class="btn btn-primary" href="contact/index.html">🚀 Start a project</a>
-    <a class="btn btn-ghost" href="work/index.html">🧩 See my work</a>
+    <a class="btn btn-primary" href="contact/index.html">Start a project</a>
+    <a class="btn btn-ghost" href="work/index.html">See my work</a>
+  </p>
+  <p class="hero-direct">
+    <span>📞 Direct contact:</span>
+    <a class="hero-chip is-key hero-phone" href="tel:+989907949967" data-umami-event="contact-phone"><span class="chip-ic" aria-hidden="true">📞</span><b dir="ltr">+98 990 794 9967</b></a>
+    <a class="hero-chip is-key hero-tg" href="https://t.me/ahz_785" target="_blank" rel="noopener" data-umami-event="contact-telegram"><span class="chip-ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span><span>Telegram ID</span> <b dir="ltr">@ahz_785</b></a>
+    <a class="hero-chip is-key hero-bale" href="https://ble.ir/ahz_785" target="_blank" rel="noopener" data-umami-event="contact-bale"><span class="chip-ic" aria-hidden="true"><svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11.425 23.987a12.218 12.218 0 0 1-2.95-.514 6.578 6.578 0 0 0-.336-.116C4.936 22.303 2.22 19.763.913 16.599a11.92 11.92 0 0 1-.9-4.063C.005 12.377.001 10.246 0 6.74 0 .71-.005 1.137.07.903.23.394.673.05 1.224.005c.421-.034.7.088 1.603.699.562.38 1.119.78 1.796 1.289.315.237.353.261.376.247l.35-.23c.58-.381 1.11-.677 1.7-.945A11.913 11.913 0 0 1 9.766.21a11.19 11.19 0 0 1 2.041-.2c1.14-.016 2.077.091 3.152.36 3.55.888 6.538 3.411 8.028 6.78.492 1.113.845 2.43.945 3.522.033.366.039.43.053.611.008.105.015.406.015.669 0 .783-.065 1.57-.169 2.064a5.474 5.474 0 0 0-.046.26c-.056.378-.214.987-.399 1.535-.205.613-.367.999-.684 1.633a11.95 11.95 0 0 1-2.623 3.436c-.44.396-.829.705-1.26 1.003-.647.445-1.307.812-2.039 1.134-.6.265-1.44.539-2.101.686a11.165 11.165 0 0 1-1.178.202 12.28 12.28 0 0 1-2.076.082zm-.61-5.92c.294-.06.678-.209.864-.337.144-.099.428-.376 2.064-2.013a161.8 161.8 0 0 1 1.764-1.753c.017 0 1.687-1.67 1.687-1.689 0-.02 1.64-1.648 1.661-1.648.01 0 .063-.047.118-.106.467-.495.682-.957.716-1.547.026-.433-.06-.909-.217-1.196a2.552 2.552 0 0 0-.983-1.024c-.281-.163-.512-.233-.888-.27-.306-.031-.688 0-.948.075-.243.07-.603.274-.853.481-.042.035-1.279 1.265-2.748 2.733l-2.671 2.67-1.093-1.09c-.6-.6-1.12-1.114-1.155-1.142a2.419 2.419 0 0 0-1.338-.51c-.404-.013-.91.09-1.224.25a2.89 2.89 0 0 0-.659.526c-.108.12-.287.357-.29.385-.003.03-.009.044-.065.16a2.312 2.312 0 0 0-.224.91c-.011.229-.01.265.019.491.045.353.24.781.51 1.115.05.063.97.992 2.044 2.064 1.507 1.505 1.98 1.97 2.074 2.039.327.24.683.388 1.101.456.182.03.5.016.734-.03z"/></svg></span><span>Bale ID</span> <b dir="ltr">@ahz_785</b></a>
+    <a class="hero-chip hero-email" href="mailto:amirhzarei785@gmail.com" data-umami-event="contact-email"><span class="chip-ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.4 2L12 12.6 19.6 7H4.4ZM20 8.7l-7.4 5.4a1 1 0 0 1-1.2 0L4 8.7V17h16V8.7Z"/></svg></span><span>Email</span> <b dir="ltr">amirhzarei785@gmail.com</b></a>
+    <a class="hero-chip hero-li" href="https://www.linkedin.com/in/ahz785/" target="_blank" rel="noopener" data-umami-event="linkedin"><span class="chip-ic" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 594">
+<path d="M298.29 593.91C297.43 593.91 296.57 593.91 295.71 593.91C292.72 592.5 288.88 593.27 285.61 593.16C278.74 592.92 271.82 592.59 264.99 591.8C246.63 589.67 228.59 585.88 210.87 580.79C133.96 558.68 62.22 497.74 29.24 424.48C17.58 398.6 8.06 371.52 4.12 343.25C2.78 333.67 1.49 324.02 1.02 314.36C0.84 310.43 2.11 303.77 0.09 300.44C0.09 298.15 0.09 295.85 0.09 293.56C2.1 290.26 0.83 280.19 1.22 275.85C2.47 261.76 4.08 247.48 7.27 233.67C15.66 197.36 30.1 163.81 50.3 132.48C113.09 35.11 236.06 -15.73 349.34 5.17C406.86 15.78 460.26 42.92 502.64 83.48C592.8 169.77 616.8 301.36 568.77 415.56C547.53 466.05 510.16 509.31 465.64 540.82C433.02 563.92 394.17 580.48 354.92 587.81C342.61 590.11 330.12 591.9 317.61 592.8C312.37 593.18 302.73 591.82 298.29 593.91ZM142.07 194.88C143.66 196.49 145.26 198.09 146.85 199.7C150.7 204.06 159.09 207.92 164.89 207.94C168.89 207.94 172.89 207.94 176.89 207.94C191.3 207.39 206.6 192.06 207.94 177.89C209.07 172.89 208.98 168.25 207.94 163.25C207.44 156.48 202.98 149.5 198.4 144.71C182.24 127.79 154.43 129.21 140.29 148.12C131.91 159.33 130.85 174.86 136.87 187.29C138.09 189.8 139.79 193.27 142.07 194.88ZM210.1 234.57C204.61 232.62 197.03 233.89 191.22 233.89C178.02 233.89 164.82 233.89 151.62 233.89C148.71 233.89 135.01 233.08 133.63 234.82C132.18 236.66 133 245.5 133 248.18C133 260.47 133 272.77 133 285.07C133 328.1 133 371.14 133 414.17C133 425.38 133 436.59 133 447.81C133 450.8 131.72 457.81 133.54 460.19C135.21 462.39 148.93 461.39 152.16 461.39C164.82 461.39 177.48 461.39 190.13 461.39C196.54 461.39 203.91 462.41 210.1 460.7C210.1 385.32 210.1 309.95 210.1 234.57ZM460.91 306.49C460.66 304.34 460.42 302.19 460.17 300.04C459.89 291.75 456.93 283.49 453.29 276.11C437.58 244.35 399.73 226.24 365.02 236.26C350.91 240.33 337.87 246.77 326.47 256.26C321.19 260.66 316.93 266.27 311.65 270.57C311.26 258.58 310.88 246.6 310.5 234.62C306.44 232.37 298.39 233.89 293.75 233.89C279.82 233.89 265.9 233.89 251.98 233.89C249.08 233.89 235.49 233.06 234.29 235.11C232.59 238 233.89 244.83 233.89 248.18C233.89 259.57 233.89 270.96 233.89 282.35C233.89 324.48 233.89 366.62 233.89 408.75C233.89 421.22 233.89 433.7 233.89 446.18C233.89 448.86 233.05 458.39 234.4 460.21C235.97 462.34 248.93 461.39 251.98 461.39C265.72 461.39 279.46 461.39 293.2 461.39C298.22 461.39 306.08 462.9 310.56 460.5C312.41 455.26 311.09 437.56 311.09 430.99C311.09 409.47 311.09 387.95 311.09 366.44C311.09 360.98 309.85 342.67 311.2 338.67C312.9 333.62 326.42 320.2 330.83 316.43C339.46 309.03 351.14 297.88 363.58 299.15C372.47 300.06 382.01 309.19 383.53 318.16C384.76 325.35 383.65 333.64 383.65 340.94C383.65 368.61 383.65 396.27 383.65 423.94C383.65 432.07 383.65 440.21 383.65 448.35C383.65 452.36 382.98 456.97 384.34 460.78C389.98 462.61 397.41 461.39 403.32 461.39C416.52 461.39 429.72 461.39 442.92 461.39C445.89 461.39 459.48 462.35 460.67 459.89C462.18 456.8 461 450.68 461 447.26C461 437.14 461 427.01 461 416.88C461 392.47 461 368.06 461 343.65C461 331.34 461.71 318.78 460.91 306.49Z" fill="currentColor" fill-rule="evenodd" stroke="none" stroke-width="0.25" stroke-linejoin="round"/>
+<path d="M207.94 163.25C208.98 168.25 209.07 172.89 207.94 177.89C207.94 173.01 207.94 168.13 207.94 163.25ZM142.07 194.88C143.66 196.49 145.26 198.09 146.85 199.7C145.26 198.09 143.66 196.49 142.07 194.88ZM164.89 207.94C168.89 207.94 172.89 207.94 176.89 207.94C172.89 207.94 168.89 207.94 164.89 207.94ZM460.17 300.04C460.42 302.19 460.66 304.34 460.91 306.49C459.36 305.08 459.93 301.98 460.17 300.04Z" fill="currentColor" fill-rule="evenodd" stroke="none" stroke-width="0.25" stroke-linejoin="round"/>
+</svg></span><span>LinkedIn</span></a>
   </p>
 
   <div class="monitor" data-bpm="72" data-bpm-hover="112" data-digits="en">
     <div class="mon-top">
-      <span class="live"><i></i>Live</span>
       <span class="bpm"><b data-bpm-out>72</b> bpm</span>
     </div>
     <div class="mon-body">
       <div class="ecg-wrap"><canvas class="ecg" role="img" aria-label="Heart monitor animation"></canvas></div>
       <dl class="readouts">
-        <div style="--ch:var(--ch1)"><dt>Studying</dt><dd>Medicine 🩺</dd></div><div style="--ch:var(--ch2)"><dt>Building</dt><dd>Websites in HTML, CSS, JavaScript and C# ⚡</dd></div><div style="--ch:var(--ch3)"><dt>Interests</dt><dd>Volleyball 🏐, piano 🎹 and Formula 1 🏎️</dd></div>
+        <div style="--ch:var(--ch1)"><dt>Studying</dt><dd>Medicine</dd></div><div style="--ch:var(--ch2)"><dt>Building</dt><dd>Websites in HTML, CSS, JavaScript and C#</dd></div><div style="--ch:var(--ch3)"><dt>Interests</dt><dd>Volleyball, piano, chess, Formula 1 and the physics of space and time</dd></div>
       </dl>
     </div>
-    <p class="mon-hint">Hover over the monitor and the pulse picks up. 💓</p>
+  </div>
+</section>
+
+<section class="sec sec-about" id="about" aria-labelledby="about-h">
+  <header class="sec-head">
+    <div class="head-row sec-title-row">
+    <h2 id="about-h">👋 About me</h2>
+    <button class="collapse-btn" type="button" data-collapse aria-expanded="true" aria-label="Collapse section" title="Collapse section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  </header>
+  <div class="about glass">
+    <p>I’m Amirhossein Zarei, a medical student at Tehran University of Medical Sciences. I also work on programming and software development projects. I’d be happy to learn more about your project and see how I can help!</p>
+    <p class="about-links">
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/ahz785/" target="_blank" rel="noopener" data-umami-event="linkedin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 594">
+<path d="M298.29 593.91C297.43 593.91 296.57 593.91 295.71 593.91C292.72 592.5 288.88 593.27 285.61 593.16C278.74 592.92 271.82 592.59 264.99 591.8C246.63 589.67 228.59 585.88 210.87 580.79C133.96 558.68 62.22 497.74 29.24 424.48C17.58 398.6 8.06 371.52 4.12 343.25C2.78 333.67 1.49 324.02 1.02 314.36C0.84 310.43 2.11 303.77 0.09 300.44C0.09 298.15 0.09 295.85 0.09 293.56C2.1 290.26 0.83 280.19 1.22 275.85C2.47 261.76 4.08 247.48 7.27 233.67C15.66 197.36 30.1 163.81 50.3 132.48C113.09 35.11 236.06 -15.73 349.34 5.17C406.86 15.78 460.26 42.92 502.64 83.48C592.8 169.77 616.8 301.36 568.77 415.56C547.53 466.05 510.16 509.31 465.64 540.82C433.02 563.92 394.17 580.48 354.92 587.81C342.61 590.11 330.12 591.9 317.61 592.8C312.37 593.18 302.73 591.82 298.29 593.91ZM142.07 194.88C143.66 196.49 145.26 198.09 146.85 199.7C150.7 204.06 159.09 207.92 164.89 207.94C168.89 207.94 172.89 207.94 176.89 207.94C191.3 207.39 206.6 192.06 207.94 177.89C209.07 172.89 208.98 168.25 207.94 163.25C207.44 156.48 202.98 149.5 198.4 144.71C182.24 127.79 154.43 129.21 140.29 148.12C131.91 159.33 130.85 174.86 136.87 187.29C138.09 189.8 139.79 193.27 142.07 194.88ZM210.1 234.57C204.61 232.62 197.03 233.89 191.22 233.89C178.02 233.89 164.82 233.89 151.62 233.89C148.71 233.89 135.01 233.08 133.63 234.82C132.18 236.66 133 245.5 133 248.18C133 260.47 133 272.77 133 285.07C133 328.1 133 371.14 133 414.17C133 425.38 133 436.59 133 447.81C133 450.8 131.72 457.81 133.54 460.19C135.21 462.39 148.93 461.39 152.16 461.39C164.82 461.39 177.48 461.39 190.13 461.39C196.54 461.39 203.91 462.41 210.1 460.7C210.1 385.32 210.1 309.95 210.1 234.57ZM460.91 306.49C460.66 304.34 460.42 302.19 460.17 300.04C459.89 291.75 456.93 283.49 453.29 276.11C437.58 244.35 399.73 226.24 365.02 236.26C350.91 240.33 337.87 246.77 326.47 256.26C321.19 260.66 316.93 266.27 311.65 270.57C311.26 258.58 310.88 246.6 310.5 234.62C306.44 232.37 298.39 233.89 293.75 233.89C279.82 233.89 265.9 233.89 251.98 233.89C249.08 233.89 235.49 233.06 234.29 235.11C232.59 238 233.89 244.83 233.89 248.18C233.89 259.57 233.89 270.96 233.89 282.35C233.89 324.48 233.89 366.62 233.89 408.75C233.89 421.22 233.89 433.7 233.89 446.18C233.89 448.86 233.05 458.39 234.4 460.21C235.97 462.34 248.93 461.39 251.98 461.39C265.72 461.39 279.46 461.39 293.2 461.39C298.22 461.39 306.08 462.9 310.56 460.5C312.41 455.26 311.09 437.56 311.09 430.99C311.09 409.47 311.09 387.95 311.09 366.44C311.09 360.98 309.85 342.67 311.2 338.67C312.9 333.62 326.42 320.2 330.83 316.43C339.46 309.03 351.14 297.88 363.58 299.15C372.47 300.06 382.01 309.19 383.53 318.16C384.76 325.35 383.65 333.64 383.65 340.94C383.65 368.61 383.65 396.27 383.65 423.94C383.65 432.07 383.65 440.21 383.65 448.35C383.65 452.36 382.98 456.97 384.34 460.78C389.98 462.61 397.41 461.39 403.32 461.39C416.52 461.39 429.72 461.39 442.92 461.39C445.89 461.39 459.48 462.35 460.67 459.89C462.18 456.8 461 450.68 461 447.26C461 437.14 461 427.01 461 416.88C461 392.47 461 368.06 461 343.65C461 331.34 461.71 318.78 460.91 306.49Z" fill="currentColor" fill-rule="evenodd" stroke="none" stroke-width="0.25" stroke-linejoin="round"/>
+<path d="M207.94 163.25C208.98 168.25 209.07 172.89 207.94 177.89C207.94 173.01 207.94 168.13 207.94 163.25ZM142.07 194.88C143.66 196.49 145.26 198.09 146.85 199.7C145.26 198.09 143.66 196.49 142.07 194.88ZM164.89 207.94C168.89 207.94 172.89 207.94 176.89 207.94C172.89 207.94 168.89 207.94 164.89 207.94ZM460.17 300.04C460.42 302.19 460.66 304.34 460.91 306.49C459.36 305.08 459.93 301.98 460.17 300.04Z" fill="currentColor" fill-rule="evenodd" stroke="none" stroke-width="0.25" stroke-linejoin="round"/>
+</svg>Find me on LinkedIn</a>
+      <a class="btn btn-ghost" href="mailto:amirhzarei785@gmail.com" data-umami-event="contact-email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.4 2L12 12.6 19.6 7H4.4ZM20 8.7l-7.4 5.4a1 1 0 0 1-1.2 0L4 8.7V17h16V8.7Z"/></svg>Email me</a>
+    </p>
   </div>
 </section>
 
 <section class="sec sec-work" id="work" aria-labelledby="featured-h">
-  
   <header class="sec-head">
+    <div class="head-row sec-title-row">
     <h2 id="featured-h">🧩 Selected work</h2>
-    <p class="sec-intro">A few things I've built. ✨</p>
+    <button class="collapse-btn" type="button" data-collapse aria-expanded="true" aria-label="Collapse section" title="Collapse section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+    <p class="sec-intro">A few things I've built.</p>
   </header>
   <div class="projects">
     <article class="project glass">
-      <a class="shot tilt" href="work/sina-insurance/index.html" aria-label="📖 Read the case study: 🛡️ Sina Insurance">
+      <a class="shot" href="work/sina-insurance/index.html" aria-label="Read the case study: 🛡️ Sina Insurance">
         
 <div class="browser ">
-  <div class="bar"><i></i><i></i><i></i><span class="url" dir="ltr">ahz785.github.io/bimesina</span></div>
+  <div class="bar"><i></i><i></i><i></i><span class="url" dir="ltr">bimetorabi.ir</span></div>
   <img src="images/work/sina-home.webp" width="1280" height="800" alt="Home page of the Sina Insurance website: a dark glass-style design with a slider and insurance categories" loading="lazy" decoding="async">
 </div>
       </a>
@@ -90,13 +124,13 @@
         <p>A Persian, right-to-left website with 31 pages: coverage guides, a magazine and contact tools. Built with HTML, CSS and JavaScript, with a custom slider and a glass-style interface.</p>
         <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul>
         <p class="btns">
-          <a class="btn btn-primary" href="work/sina-insurance/index.html">📖 Read the case study</a>
-          <a class="btn btn-ghost" href="https://ahz785.github.io/bimesina/" target="_blank" rel="noopener">🌐 Visit the site<svg viewBox="0 0 24 24" aria-hidden="true" class="ico-out"><path d="M14 3h7v7h-2V6.4l-8.3 8.3-1.4-1.4L17.6 5H14V3ZM5 5h6v2H6v11h11v-5h2v7H4V5h1Z"/></svg></a>
+          <a class="btn btn-primary" href="work/sina-insurance/index.html">Read the case study</a>
+          <a class="btn btn-ghost" href="https://bimetorabi.ir/" target="_blank" rel="noopener">Visit the site<svg viewBox="0 0 24 24" aria-hidden="true" class="ico-out"><path d="M14 3h7v7h-2V6.4l-8.3 8.3-1.4-1.4L17.6 5H14V3ZM5 5h6v2H6v11h11v-5h2v7H4V5h1Z"/></svg></a>
         </p>
       </div>
     </article>
     <article class="project project-flip glass">
-      <a class="shot tilt" href="index.html" aria-label="🌐 This site">
+      <a class="shot" href="index.html" aria-label="🌐 This site">
         
 <div class="browser ">
   <div class="bar"><i></i><i></i><i></i><span class="url" dir="ltr">amirhzarei.ir</span></div>
@@ -110,57 +144,35 @@
         <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node</li></ul>
       </div>
     </article></div>
-  <p class="more"><a class="btn btn-ghost" href="work/index.html">🧩 All work</a></p>
-</section>
-
-
-<section class="sec sec-gallery" aria-labelledby="gal-strip-h">
-  
-  <header class="sec-head">
-    <h2 id="gal-strip-h">🖼️ A closer look</h2>
-    <p class="sec-intro">More screens from the Sina Insurance project. ✨</p>
-  </header>
-  <div class="gallery-strip">
-    
-      <figure class="gshot glass">
-        <img src="images/work/sina-inner.webp" alt="A coverage guide page" loading="lazy" decoding="async">
-        <figcaption>A coverage guide page</figcaption>
-      </figure>
-      <figure class="gshot glass">
-        <img src="images/work/sina-contact.webp" alt="The contact page" loading="lazy" decoding="async">
-        <figcaption>The contact page</figcaption>
-      </figure>
-      <figure class="gshot glass">
-        <img src="images/work/sina-mobile.webp" alt="The home page on a phone" loading="lazy" decoding="async">
-        <figcaption>The home page on a phone</figcaption>
-      </figure>
-  </div>
+  <p class="more"><a class="btn btn-ghost" href="work/index.html">All work</a></p>
 </section>
 
 <section class="sec sec-services" aria-labelledby="hs-h">
-  
   <header class="sec-head">
+    <div class="head-row sec-title-row">
     <h2 id="hs-h">🧰 What I can build for you</h2>
-    <p class="sec-intro">Small, fast, custom sites for businesses. 🚀</p>
-  </header>
-  <div class="offers">
-    <article class="offer glass"><span class="offer-e" aria-hidden="true">🏢</span><h3>Business websites</h3><p>Multi-page sites that explain what you do, show your work and make it easy to get in touch.</p></article><article class="offer glass"><span class="offer-e" aria-hidden="true">🎯</span><h3>Landing pages</h3><p>One focused page for a product, an event or an offer.</p></article><article class="offer glass"><span class="offer-e" aria-hidden="true">↔️</span><h3>Right-to-left and bilingual sites</h3><p>Layouts and typography that work in right-to-left and left-to-right languages, with a language switch when you need one.</p></article><article class="offer glass"><span class="offer-e" aria-hidden="true">⚡</span><h3>Fixes and speed-ups</h3><p>Cleaner code, faster loading, search basics and help with hosting for a site you already have.</p></article>
+    <button class="collapse-btn" type="button" data-collapse aria-expanded="true" aria-label="Collapse section" title="Collapse section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   </div>
-  <p class="more"><a class="btn btn-ghost" href="services/index.html">🧰 See all services</a></p>
+    <p class="sec-intro">Small, custom-built sites, from a single landing page to a multilingual business site.</p>
+  </header>
+  <div class="service-summary glass">
+    <ul class="tags">
+      <li>Business websites</li><li>Landing pages</li><li>Right-to-left and bilingual sites</li><li>Fixes and speed-ups</li>
+    </ul>
+    <a class="btn btn-ghost" href="services/index.html">See all services</a>
+  </div>
 </section>
 
 <section class="sec sec-skills" id="skills" aria-labelledby="skills-h">
-  
   <header class="sec-head">
+    <div class="head-row sec-title-row">
     <h2 id="skills-h">🛠️ Skills</h2>
-    <p class="sec-intro">What I study and what I build with. ⚙️</p>
+    <button class="collapse-btn" type="button" data-collapse aria-expanded="true" aria-label="Collapse section" title="Collapse section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+    <p class="sec-intro">What I study and what I build with.</p>
   </header>
   <div class="skills">
     
-    <article class="skill glass" style="--s1:var(--a3);--s2:var(--a4)">
-      <h3>🔬 Science</h3>
-      <ul><li>Stem-cell biology</li><li>Regenerative medicine</li><li>Computational biology</li><li>AI in biology</li></ul>
-    </article>
     <article class="skill glass" style="--s1:var(--a1);--s2:var(--a2)">
       <h3>🌐 Web</h3>
       <ul><li>HTML and CSS</li><li>JavaScript</li><li>Bootstrap</li><li>C# and .NET Core</li><li>Right-to-left and Persian typography</li></ul>
@@ -169,29 +181,45 @@
       <h3>🧰 Tools</h3>
       <ul><li>VS Code</li><li>Rider</li><li>Git and GitHub</li><li>GitHub Pages</li></ul>
     </article>
+    <article class="skill glass" style="--s1:var(--a3);--s2:var(--a4)">
+      <h3>🔬 Science</h3>
+      <ul><li>Stem-cell biology</li><li>Regenerative medicine</li><li>Computational biology</li><li>AI in biology</li></ul>
+    </article>
   </div>
 </section>
 
 <section class="sec sec-interests" id="interests" aria-labelledby="interests-h">
-  
   <header class="sec-head">
+    <div class="head-row sec-title-row">
     <h2 id="interests-h">❤️ Interests</h2>
-    <p class="sec-intro">Some of these come with a toy to play with. 🎛️</p>
+    <button class="collapse-btn" type="button" data-collapse aria-expanded="true" aria-label="Collapse section" title="Collapse section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+    <p class="sec-intro">Some of these come with a small toy to play with. My cosmos interest is the real physics of space and time — no astrology or superstition.</p>
   </header>
-  <div class="bento">
+  <ul class="interest-keywords" aria-label="❤️ Interests"><li>🌌 Cosmos</li><li>⚛️ Quantum physics</li><li>🚀 Space</li><li>🕰️ Space-time physics</li></ul>
+  <div class="bento-bar">
+    <button type="button" class="tile-btn bento-toggle" data-widgets-toggle aria-expanded="true" aria-controls="bento-grid">
+      <span class="bento-toggle-ic" aria-hidden="true">▣</span>
+      <span data-widgets-label>Close widgets</span>
+    </button>
+  </div>
+  <div class="bento" id="bento-grid" data-bento>
     <article class="tile tile-piano glass">
       <h3>🎹 Piano</h3>
-      <p class="tile-hint">Try the keys 🎹</p>
+      <p class="tile-hint">Try the keys</p>
       
-<div class="piano" dir="ltr" role="group" aria-label="Two-octave piano keyboard">
+<div class="piano" dir="ltr" role="group" aria-label="Two-octave piano keyboard" data-audio="audio/piano/">
   <button type="button" class="key key-w" data-f="261.63" aria-label="C4"></button><button type="button" class="key key-w" data-f="293.66" aria-label="D4"></button><button type="button" class="key key-w" data-f="329.63" aria-label="E4"></button><button type="button" class="key key-w" data-f="349.23" aria-label="F4"></button><button type="button" class="key key-w" data-f="392.00" aria-label="G4"></button><button type="button" class="key key-w" data-f="440.00" aria-label="A4"></button><button type="button" class="key key-w" data-f="493.88" aria-label="B4"></button><button type="button" class="key key-w" data-f="523.25" aria-label="C5"></button><button type="button" class="key key-w" data-f="587.33" aria-label="D5"></button><button type="button" class="key key-w" data-f="659.26" aria-label="E5"></button><button type="button" class="key key-w" data-f="698.46" aria-label="F5"></button><button type="button" class="key key-w" data-f="783.99" aria-label="G5"></button><button type="button" class="key key-w" data-f="880.00" aria-label="A5"></button><button type="button" class="key key-w" data-f="987.77" aria-label="B5"></button><button type="button" class="key key-w" data-f="1046.50" aria-label="C6"></button>
   <button type="button" class="key key-b" data-f="277.18" aria-label="C#4" style="left:calc(6.667% - 2.067%);width:4.133%"></button><button type="button" class="key key-b" data-f="311.13" aria-label="D#4" style="left:calc(13.333% - 2.067%);width:4.133%"></button><button type="button" class="key key-b" data-f="369.99" aria-label="F#4" style="left:calc(26.667% - 2.067%);width:4.133%"></button><button type="button" class="key key-b" data-f="415.30" aria-label="G#4" style="left:calc(33.333% - 2.067%);width:4.133%"></button><button type="button" class="key key-b" data-f="466.16" aria-label="A#4" style="left:calc(40.000% - 2.067%);width:4.133%"></button><button type="button" class="key key-b" data-f="554.37" aria-label="C#5" style="left:calc(53.333% - 2.067%);width:4.133%"></button><button type="button" class="key key-b" data-f="622.25" aria-label="D#5" style="left:calc(60.000% - 2.067%);width:4.133%"></button><button type="button" class="key key-b" data-f="739.99" aria-label="F#5" style="left:calc(73.333% - 2.067%);width:4.133%"></button><button type="button" class="key key-b" data-f="830.61" aria-label="G#5" style="left:calc(80.000% - 2.067%);width:4.133%"></button><button type="button" class="key key-b" data-f="932.33" aria-label="A#5" style="left:calc(86.667% - 2.067%);width:4.133%"></button>
 </div>
+<button type="button" class="pedal" data-pedal aria-pressed="false" title="Let the notes ring after you release the keys" aria-label="Sustain pedal">
+  <span class="pedal-dot" aria-hidden="true"></span><span>Sustain pedal</span>
+</button>
     </article>
 
-    <article class="tile tile-f1 glass" data-cal="f1" data-locale="en-GB" data-lang="en" data-ended="The season is over. See you next year 🏁" data-live="Race weekend is on 🏁" data-tba="time TBA" data-home="Home" data-away="Away" data-neutral="Neutral" data-none="No upcoming fixtures in the calendar. 🏁">
+    <article class="tile tile-f1 glass" data-cal="f1" data-locale="en-GB" data-lang="en" data-ended="Season complete — see you next year 🏁" data-live="Race weekend is on 🏁" data-last="Last Grand Prix" data-winner="Winner" data-last-news="Latest news" data-tba="time TBA" data-home="Home" data-away="Away" data-neutral="Neutral" data-none="No upcoming matches in the calendar right now." data-comp="Italian SuperLega">
       <h3>🏎️ Formula 1</h3>
-      <p class="tile-hint">Next race</p>
+      <p class="tile-hint cal-next">Next race</p>
       <p class="cal-name" data-name>…</p>
       <p class="cal-meta" data-meta></p>
       <div class="f1-clock" role="timer" aria-live="off">
@@ -202,11 +230,17 @@
       </div>
       <p class="tile-hint cal-up">Coming up</p>
       <ul class="cal-list" data-list></ul>
+      <div class="cal-last" data-cal-last hidden>
+        <p class="tile-hint" data-last-label></p>
+        <p class="cal-last-title" data-last-title></p>
+        <p class="cal-last-meta" data-last-meta></p>
+        <p class="cal-last-win" data-last-win hidden><span aria-hidden="true">🏆</span> <b data-last-winner></b> <small data-last-team></small></p>
+      </div>
     </article>
 
-    <article class="tile tile-barca glass" data-cal="barca" data-locale="en-GB" data-lang="en" data-ended="The season is over. See you next year 🏁" data-live="Race weekend is on 🏁" data-tba="time TBA" data-home="Home" data-away="Away" data-neutral="Neutral" data-none="No upcoming fixtures in the calendar. 🏁">
+    <article class="tile tile-barca glass" data-cal="barca" data-locale="en-GB" data-lang="en" data-ended="Season complete — see you next year 🏁" data-live="Race weekend is on 🏁" data-last="Last Grand Prix" data-winner="Winner" data-last-news="Latest news" data-tba="time TBA" data-home="Home" data-away="Away" data-neutral="Neutral" data-none="No upcoming matches in the calendar right now." data-comp="Italian SuperLega">
       <h3>⚽ FC Barcelona</h3>
-      <p class="tile-hint">Next match</p>
+      <p class="tile-hint cal-next">Next match</p>
       <p class="cal-name" data-name>…</p>
       <p class="cal-meta" data-meta></p>
       <div class="f1-clock" role="timer" aria-live="off">
@@ -217,61 +251,130 @@
       </div>
       <p class="tile-hint cal-up">Coming up</p>
       <ul class="cal-list" data-list></ul>
+      <div class="cal-last" data-cal-last hidden>
+        <p class="tile-hint" data-last-label></p>
+        <p class="cal-last-title" data-last-title></p>
+        <p class="cal-last-meta" data-last-meta></p>
+        <p class="cal-last-win" data-last-win hidden><span aria-hidden="true">🏆</span> <b data-last-winner></b> <small data-last-team></small></p>
+      </div>
     </article>
 
-    <article class="tile tile-ball glass">
-      <h3>🏐 Volleyball</h3>
-      <button class="ball" type="button" data-ball aria-label="Tap the ball to keep the rally going"><span aria-hidden="true">🏐</span></button>
-      <p class="tile-hint">Tap the ball to keep the rally going</p>
-      <p class="rally">Rally: <b data-rally data-locale="en-GB">0</b></p>
+    <article class="tile tile-chess glass" data-chess data-locale="en-GB"
+      data-label="Chess puzzle board" data-hint-msg="The highlighted piece makes the key move." data-wrong="That doesn't force mate — try another move."
+      data-good="Good — keep the attack going." data-mate-in="Mate in {n}" data-reply="Black plays {move} — your move.">
+      <h3>♟️ Chess</h3>
+      <p class="tile-hint">White to move — find the forced mate.</p>
+      <div class="chess-board" data-chess-board role="grid" aria-label="Chess puzzle board"></div>
+      <p class="chess-msg" data-chess-msg aria-live="polite"></p>
+      <div class="chess-actions">
+        <button type="button" class="tile-btn" data-chess-hint>Hint</button>
+        <button type="button" class="tile-btn" data-chess-next>Next puzzle</button>
+        <span class="chess-count" data-chess-count></span>
+      </div>
     </article>
 
     <article class="tile tile-gh glass" data-gh="ahz785" data-locale="en-GB"
       data-error="Couldn't load GitHub right now.">
-      <h3>💻 Computer</h3>
-      <div class="gh-stats">
-        <div><b data-gh-repos>–</b><span>Public repos</span></div>
-        <div><b data-gh-followers>–</b><span>Followers</span></div>
+      <div class="gh-head">
+        <h3>💻 Computer</h3>
+        <div class="gh-stats">
+          <div><b data-gh-repos>–</b><span>Public repos</span></div>
+          <div><b data-gh-followers>–</b><span>Followers</span></div>
+        </div>
+        <a class="btn btn-ghost" href="https://github.com/ahz785" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>Open GitHub</a>
       </div>
-      <p class="tile-hint">Latest work</p>
-      <ul class="gh-list" data-gh-list><li class="gh-note">Loading GitHub…</li></ul>
-      <a class="btn btn-ghost" href="https://github.com/ahz785" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>Open GitHub</a>
+      <div class="gh-body">
+        <p class="tile-hint">Latest work</p>
+        <ul class="gh-list" data-gh-list><li class="gh-note">Loading GitHub…</li></ul>
+      </div>
     </article>
 
-    <article class="tile tile-med glass">
-      <h3>🩺 Medicine</h3>
-      <svg class="med-line" viewBox="0 0 240 60" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 34 H58 L68 34 L76 10 L86 52 L94 22 L100 34 H150 L160 34 L168 8 L178 52 L186 22 L192 34 H240" />
-      </svg>
+    <article class="tile tile-volley glass" data-cal="volley" data-locale="en-GB" data-lang="en" data-ended="Season complete — see you next year 🏁" data-live="Race weekend is on 🏁" data-last="Last Grand Prix" data-winner="Winner" data-last-news="Latest news" data-tba="time TBA" data-home="Home" data-away="Away" data-neutral="Neutral" data-none="No upcoming matches in the calendar right now." data-comp="Italian SuperLega">
+      <h3>🏐 Volleyball</h3>
+      <p class="tile-hint cal-next">Next match</p>
+      <p class="cal-name" data-name>…</p>
+      <p class="cal-meta" data-meta></p>
+      <div class="f1-clock" role="timer" aria-live="off">
+        <div><b data-d>--</b><span>days</span></div>
+        <div><b data-h>--</b><span>hours</span></div>
+        <div><b data-m>--</b><span>min</span></div>
+        <div><b data-s>--</b><span>sec</span></div>
+      </div>
+      <p class="tile-hint cal-up">Coming up</p>
+      <ul class="cal-list" data-list></ul>
+      <div class="cal-last" data-cal-last hidden>
+        <p class="tile-hint" data-last-label></p>
+        <p class="cal-last-title" data-last-title></p>
+        <p class="cal-last-meta" data-last-meta></p>
+        <p class="cal-last-win" data-last-win hidden><span aria-hidden="true">🏆</span> <b data-last-winner></b> <small data-last-team></small></p>
+      </div>
+    </article>
+
+    <article class="tile tile-word glass" data-word data-locale="en-GB">
+      <h3>📖 Word of the day</h3>
+      <p class="tile-hint">One word a day in English, German and Spanish.</p>
+      <ul class="word-list">
+        <li class="word-row" data-word-lang="en">
+          <span class="word-lang">English</span>
+          <span class="word-main"><b dir="ltr" data-word-text>…</b><small dir="ltr" data-word-ipa></small></span>
+          <span class="word-def" data-word-def></span>
+        </li><li class="word-row" data-word-lang="de">
+          <span class="word-lang">Deutsch</span>
+          <span class="word-main"><b dir="ltr" data-word-text>…</b><small dir="ltr" data-word-ipa></small></span>
+          <span class="word-def" data-word-def></span>
+        </li><li class="word-row" data-word-lang="es">
+          <span class="word-lang">Español</span>
+          <span class="word-main"><b dir="ltr" data-word-text>…</b><small dir="ltr" data-word-ipa></small></span>
+          <span class="word-def" data-word-def></span>
+        </li>
+      </ul>
     </article>
   </div>
 </section>
+<script type="application/json" id="chess-data">[{"fen":"4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w - - 0 16","rating":2000,"mate":2,"line":[{"from":"b3","to":"b8","promo":"","san":"Qb8+!!"},{"from":"d7","to":"b8","promo":"","san":"Nxb8"},{"from":"d1","to":"d8","promo":"","san":"Rd8#"}],"solution":"Qb8+!! Nxb8 Rd8# — Morphy's Opera Game finish: the queen sacrifice deflects the knight, and the rook mates on the back rank."},{"fen":"r2qkbnr/ppp2ppp/2np4/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w - - 0 6","rating":1900,"mate":2,"line":[{"from":"c4","to":"f7","promo":"","san":"Bxf7+!"},{"from":"e8","to":"e7","promo":"","san":"Ke7"},{"from":"c3","to":"d5","promo":"","san":"Nd5#"}],"solution":"Bxf7+! Ke7 Nd5# — Légal's classic: the bishop check drags the king up the board, and the knight delivers mate."},{"fen":"rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w - - 0 9","rating":2100,"mate":3,"line":[{"from":"d3","to":"d8","promo":"","san":"Qd8+!!"},{"from":"e8","to":"d8","promo":"","san":"Kxd8"},{"from":"d2","to":"g5","promo":"","san":"Bg5+!"},{"from":"d8","to":"c7","promo":"","san":"Kc7"},{"from":"g5","to":"d8","promo":"","san":"Bd8#"}],"solution":"Qd8+!! Kxd8 Bg5+ Kc7 Bd8# — Réti's immortal queen sacrifice: the bishops take over and mate on the long diagonal."},{"fen":"5r1k/6pp/7N/3Q4/8/8/8/6K1 w - - 0 1","rating":1900,"mate":2,"line":[{"from":"d5","to":"g8","promo":"","san":"Qg8+!!"},{"from":"f8","to":"g8","promo":"","san":"Rxg8"},{"from":"h6","to":"f7","promo":"","san":"Nf7#"}],"solution":"Qg8+!! Rxg8 Nf7# — the classic smothered mate: the queen gives herself up so the knight can seal every escape square."}]</script>
+<script type="application/json" id="word-data">{"en":[{"w":"serendipity","ipa":"/ˌser.ənˈdɪp.ə.ti/","en":"finding something good by chance","fa":"خوش‌اتفاقی؛ یافتن چیزی خوب بر حسب تصادف"},{"w":"resilient","ipa":"/rɪˈzɪl.i.ənt/","en":"able to recover quickly from difficulty","fa":"تاب‌آور؛ کسی که زود از سختی برمی‌خیزد"},{"w":"lucid","ipa":"/ˈluː.sɪd/","en":"clear and easy to understand","fa":"روشن و ساده؛ легко فهم‌پذیر"},{"w":"ephemeral","ipa":"/ɪˈfem.ər.əl/","en":"lasting for a very short time","fa":"زودگذر؛ کوتاه‌مدت"},{"w":"curiosity","ipa":"/ˌkjʊə.riˈɒs.ə.ti/","en":"a strong wish to know or learn something","fa":"کنجکاوی؛ اشتیاق به دانستن"},{"w":"threshold","ipa":"/ˈθreʃ.əʊld/","en":"the point at which something begins or changes","fa":"آستانه؛ نقطه‌ی آغاز یا تغییر"},{"w":"nuance","ipa":"/ˈnjuː.ɑːns/","en":"a small difference in meaning or feeling","fa":"تفاوت ظریف در معنا یا حس"},{"w":"momentum","ipa":"/məˈmen.təm/","en":"the force gained by movement or progress","fa":"تکانه؛ نیروی حاصل از حرکت یا پیشرفت"},{"w":"clarity","ipa":"/ˈklær.ə.ti/","en":"the quality of being clear and exact","fa":"شفافیت و روشنی"},{"w":"deduce","ipa":"/dɪˈdjuːs/","en":"to reach a conclusion from known facts","fa":"نتیجه‌گیری از روی اطلاعات موجود"},{"w":"equilibrium","ipa":"/ˌiː.kwɪˈlɪb.ri.əm/","en":"a state of balance between opposing forces","fa":"تعادل میان نیروهای مخالف"},{"w":"fleeting","ipa":"/ˈfliː.tɪŋ/","en":"lasting only a moment","fa":"لحظه‌ای؛ بسیار کوتاه"},{"w":"tenacious","ipa":"/təˈneɪ.ʃəs/","en":"determined and not giving up easily","fa":"سرسخت؛ پشتکاردار"},{"w":"subtle","ipa":"/ˈsʌt.əl/","en":"not obvious; delicate or precise","fa":"ظریف؛ نامحسوس"},{"w":"horizon","ipa":"/həˈraɪ.zən/","en":"the line where earth and sky seem to meet","fa":"افق؛ خط تلاقی آسمان و زمین"},{"w":"glimpse","ipa":"/ɡlɪmps/","en":"a very quick look at something","fa":"نگاه گذرا"},{"w":"inertia","ipa":"/ɪˈnɜː.ʃə/","en":"a tendency to stay still or to keep moving","fa":"لَختی؛ مقاومت در برابر تغییر حرکت"},{"w":"ponder","ipa":"/ˈpɒn.dər/","en":"to think carefully about something","fa":"اندیشیدن؛ با دقت فکر کردن"},{"w":"versatile","ipa":"/ˈvɜː.sə.taɪl/","en":"able to adapt to many different uses","fa":"همه‌کاره؛ سازگار با کاربردهای گوناگون"},{"w":"intricate","ipa":"/ˈɪn.trɪ.kət/","en":"very detailed and complicated","fa":"پیچیده و پرجزئیات"},{"w":"solace","ipa":"/ˈsɒl.əs/","en":"comfort in a time of sadness or worry","fa":"آرامش و تسلی در سختی"},{"w":"candid","ipa":"/ˈkæn.dɪd/","en":"honest and direct, without hiding anything","fa":"راست‌گو و صریح"},{"w":"vivid","ipa":"/ˈvɪv.ɪd/","en":"producing strong, clear pictures in the mind","fa":"زنده و روشن در ذهن"},{"w":"benevolent","ipa":"/bəˈnev.əl.ənt/","en":"kind and wishing to help others","fa":"خیرخواه و مهربان"}],"de":[{"w":"die Zeit","ipa":"/diː tsaɪt/","en":"time","fa":"زمان"},{"w":"die Neugier","ipa":"/diː ˈnɔɪ̯ɡiːɐ̯/","en":"curiosity","fa":"کنجکاوی"},{"w":"der Augenblick","ipa":"/deːɐ̯ ˈaʊ̯ɡn̩ˌblɪk/","en":"the moment, an instant","fa":"لحظه"},{"w":"die Ruhe","ipa":"/diː ˈʁuːə/","en":"calm, quietness","fa":"آرامش"},{"w":"der Horizont","ipa":"/deːɐ̯ hoʁiˈt͡sɔnt/","en":"the horizon","fa":"افق"},{"w":"die Erinnerung","ipa":"/diː ɛɐ̯ˈɪnəʁʊŋ/","en":"memory, recollection","fa":"خاطره، یاد"},{"w":"der Stern","ipa":"/deːɐ̯ ʃtɛʁn/","en":"star","fa":"ستاره"},{"w":"die Bewegung","ipa":"/diː bəˈveːɡʊŋ/","en":"movement, motion","fa":"حرکت"},{"w":"klar","ipa":"/klaːɐ̯/","en":"clear","fa":"روشن، واضح"},{"w":"die Quelle","ipa":"/diː ˈkvɛlə/","en":"source, spring","fa":"سرچشمه"},{"w":"der Raum","ipa":"/deːɐ̯ ʁaʊ̯m/","en":"space, room","fa":"فضا"},{"w":"die Schwerkraft","ipa":"/diː ˈʃveːɐ̯kʁaft/","en":"gravity","fa":"گرانش"},{"w":"der Gedanke","ipa":"/deːɐ̯ ɡəˈdaŋkə/","en":"thought","fa":"اندیشه"},{"w":"die Neigung","ipa":"/diː ˈnaɪ̯ɡʊŋ/","en":"inclination, tendency","fa":"گرایش"},{"w":"der Weg","ipa":"/deːɐ̯ veːk/","en":"path, way","fa":"راه"},{"w":"die Stille","ipa":"/diː ˈʃtɪlə/","en":"silence, stillness","fa":"سکوت"},{"w":"der Funke","ipa":"/deːɐ̯ ˈfʊŋkə/","en":"spark","fa":"جرقه"},{"w":"die Zukunft","ipa":"/diː ˈt͡suːkʊnft/","en":"future","fa":"آینده"},{"w":"der Anfang","ipa":"/deːɐ̯ ˈanfaŋ/","en":"beginning","fa":"آغاز"},{"w":"die Tiefe","ipa":"/diː ˈtiːfə/","en":"depth","fa":"عمق"},{"w":"der Mut","ipa":"/deːɐ̯ muːt/","en":"courage","fa":"شجاعت"},{"w":"die Verbindung","ipa":"/diː fɛɐ̯ˈbɪndʊŋ/","en":"connection, link","fa":"پیوند، اتصال"},{"w":"der Wind","ipa":"/deːɐ̯ vɪnt/","en":"wind","fa":"باد"},{"w":"die Erkenntnis","ipa":"/diː ɛɐ̯ˈkɛntnɪs/","en":"insight, realization","fa":"درک، بصیرت"}],"es":[{"w":"el tiempo","ipa":"/el ˈtjem.po/","en":"time, weather","fa":"زمان، هوا"},{"w":"la curiosidad","ipa":"/la ku.ɾjo.siˈðað/","en":"curiosity","fa":"کنجکاوی"},{"w":"el instante","ipa":"/el insˈtan.te/","en":"instant, moment","fa":"لحظه"},{"w":"la calma","ipa":"/la ˈkal.ma/","en":"calm","fa":"آرامش"},{"w":"el horizonte","ipa":"/el o.ɾiˈson.te/","en":"horizon","fa":"افق"},{"w":"el recuerdo","ipa":"/el reˈkweɾ.ðo/","en":"memory, souvenir","fa":"خاطره"},{"w":"la estrella","ipa":"/la esˈtɾe.ʝa/","en":"star","fa":"ستاره"},{"w":"el movimiento","ipa":"/el mo.βiˈmjen.to/","en":"movement","fa":"حرکت"},{"w":"claro","ipa":"/ˈkla.ɾo/","en":"clear, bright","fa":"روشن، واضح"},{"w":"la fuente","ipa":"/la ˈfwen.te/","en":"source, fountain","fa":"سرچشمه"},{"w":"el espacio","ipa":"/el esˈpa.sjo/","en":"space","fa":"فضا"},{"w":"la gravedad","ipa":"/la ɡɾa.βeˈðað/","en":"gravity","fa":"گرانش"},{"w":"el pensamiento","ipa":"/el pen.saˈmjen.to/","en":"thought","fa":"اندیشه"},{"w":"el camino","ipa":"/el kaˈmi.no/","en":"path, road","fa":"راه"},{"w":"el silencio","ipa":"/el siˈlen.sjo/","en":"silence","fa":"سکوت"},{"w":"la chispa","ipa":"/la ˈtʃis.pa/","en":"spark","fa":"جرقه"},{"w":"el futuro","ipa":"/el fuˈtu.ɾo/","en":"future","fa":"آینده"},{"w":"el principio","ipa":"/el pɾinˈsi.pjo/","en":"beginning, principle","fa":"آغاز، اصل"},{"w":"la profundidad","ipa":"/la pɾo.fun.diˈðað/","en":"depth","fa":"عمق"},{"w":"el valor","ipa":"/el baˈloɾ/","en":"value, courage","fa":"ارزش، شجاعت"},{"w":"la conexión","ipa":"/la ko.nekˈsjon/","en":"connection","fa":"پیوند، اتصال"},{"w":"el viento","ipa":"/el ˈbjen.to/","en":"wind","fa":"باد"},{"w":"la luz","ipa":"/la lus/","en":"light","fa":"نور"},{"w":"la duda","ipa":"/la ˈdu.ða/","en":"doubt","fa":"تردید"}]}</script>
 
 
-<section class="sec sec-cta" aria-label="Have a project in mind? 💡">
+<section class="sec sec-cta" aria-label="Let's talk about your site.">
   <div class="band">
     <div>
-      <h2>Have a project in mind? 💡</h2>
-      <p>Tell me what you need and I'll reply with a plan.</p>
+      <div class="head-row band-title-row">
+    <h2>Let's talk about your site.</h2>
+    <button class="collapse-btn" type="button" data-collapse aria-expanded="true" aria-label="Collapse section" title="Collapse section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+      <p>Tell me what the site should do, and I'll reply with a scope and timeline.</p>
     </div>
-    <a class="btn btn-light" href="contact/index.html">✉️ Start a project</a>
+    <a class="btn btn-light" href="contact/index.html">Send a message</a>
   </div>
 </section>
 </main>
-<script type="application/json" id="cal-data">{"updated":"2026-10-24","f1":[{"en":"United States Grand Prix","fa":"گرندپری آمریکا","place":{"en":"Austin, USA","fa":"آستین، آمریکا"},"utc":"2026-10-25T20:00:00Z"},{"en":"Mexico City Grand Prix","fa":"گرندپری مکزیکوسیتی","place":{"en":"Mexico City, Mexico","fa":"مکزیکوسیتی، مکزیک"},"utc":"2026-11-01T20:00:00Z"},{"en":"São Paulo Grand Prix","fa":"گرندپری سائوپائولو","place":{"en":"São Paulo, Brazil","fa":"سائوپائولو، برزیل"},"utc":"2026-11-08T17:00:00Z"},{"en":"Las Vegas Grand Prix","fa":"گرندپری لاس‌وگاس","place":{"en":"Las Vegas, USA","fa":"لاس‌وگاس، آمریکا"},"utc":"2026-11-22T04:00:00Z"},{"en":"Qatar Grand Prix","fa":"گرندپری قطر","place":{"en":"Lusail, Qatar","fa":"لوسیل، قطر"},"utc":"2026-11-29T16:00:00Z"},{"en":"Abu Dhabi Grand Prix","fa":"گرندپری ابوظبی","place":{"en":"Abu Dhabi, UAE","fa":"ابوظبی، امارات"},"utc":"2026-12-06T13:00:00Z"}],"barca":[{"date":"2026-10-25","utc":"2026-10-25T20:00:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Real Madrid","fa":"رئال مادرید"},"home":true},{"date":"2026-10-31","utc":"2026-10-31T20:00:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Alavés","fa":"آلاوس"},"home":true},{"date":"2026-11-03","utc":"2026-11-03T20:00:00Z","comp":{"en":"Champions League","fa":"لیگ قهرمانان"},"opp":{"en":"Aston Villa","fa":"استون ویلا"},"home":true},{"date":"2026-11-08","utc":"2026-11-08T20:00:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Atlético Madrid","fa":"اتلتیکو مادرید"},"home":false},{"date":"2026-11-22","utc":"2026-11-22T13:00:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Villarreal","fa":"ویارئال"},"home":true},{"date":"2026-11-25","utc":"2026-11-25T17:45:00Z","comp":{"en":"Champions League","fa":"لیگ قهرمانان"},"opp":{"en":"Sabah","fa":"صباح"},"home":false},{"date":"2026-11-29","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Deportivo de La Coruña","fa":"دپورتیوو لاکرونیا"},"home":false},{"date":"2026-12-06","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Celta de Vigo","fa":"سلتا ویگو"},"home":true},{"date":"2026-12-08","utc":"2026-12-08T20:00:00Z","comp":{"en":"Champions League","fa":"لیگ قهرمانان"},"opp":{"en":"Manchester City","fa":"منچسترسیتی"},"home":true},{"date":"2026-12-13","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Málaga","fa":"مالاگا"},"home":false},{"date":"2026-12-20","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Real Sociedad","fa":"رئال سوسیداد"},"home":true},{"date":"2027-01-03","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Espanyol","fa":"اسپانیول"},"home":false},{"date":"2027-01-10","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Osasuna","fa":"اوساسونا"},"home":false},{"date":"2027-01-17","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Elche","fa":"التچه"},"home":true},{"date":"2027-01-20","utc":"2027-01-20T20:00:00Z","comp":{"en":"Champions League","fa":"لیگ قهرمانان"},"opp":{"en":"Sporting Lisbon","fa":"اسپورتینگ لیسبون"},"home":false},{"date":"2027-01-24","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Alavés","fa":"آلاوس"},"home":false},{"date":"2027-01-27","utc":"2027-01-27T20:00:00Z","comp":{"en":"Champions League","fa":"لیگ قهرمانان"},"opp":{"en":"Como 1907","fa":"کومو"},"home":true},{"date":"2027-01-31","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Valencia","fa":"والنسیا"},"home":true},{"date":"2027-02-02","utc":"2027-02-02T19:00:00Z","comp":{"en":"Super Cup final","fa":"فینال سوپرکوپا"},"opp":{"en":"Atlético Madrid","fa":"اتلتیکو مادرید"},"home":null},{"date":"2027-02-07","utc":null,"comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Atlético Madrid","fa":"اتلتیکو مادرید"},"home":true}]}</script>
+<script type="application/json" id="cal-data">{"updated":"2026-12-23","f1":[],"barca":[{"date":"2027-01-02","utc":"2027-01-02T20:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Espanyol","fa":"اسپانیول"},"home":false},{"date":"2027-01-07","utc":"2027-01-07T20:00Z","comp":{"en":"Copa del Rey","fa":"کوپا دل ری"},"opp":{"en":"Sporting Gijón","fa":"Sporting Gijón"},"home":false},{"date":"2027-01-10","utc":"2027-01-10T20:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Osasuna","fa":"اوساسونا"},"home":false},{"date":"2027-01-17","utc":"2027-01-17T20:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Elche","fa":"التچه"},"home":true},{"date":"2027-01-20","utc":"2027-01-20T20:00Z","comp":{"en":"Champions League","fa":"لیگ قهرمانان"},"opp":{"en":"Sporting CP","fa":"اسپورتینگ"},"home":false},{"date":"2027-01-24","utc":"2027-01-24T20:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Alavés","fa":"آلاوس"},"home":false},{"date":"2027-01-27","utc":"2027-01-27T20:00Z","comp":{"en":"Champions League","fa":"لیگ قهرمانان"},"opp":{"en":"Como","fa":"کومو"},"home":true},{"date":"2027-01-31","utc":"2027-01-31T20:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Valencia","fa":"والنسیا"},"home":true},{"date":"2027-02-02","utc":"2027-02-02T19:00Z","comp":{"en":"Super Cup","fa":"سوپرکوپا"},"opp":{"en":"Atlético Madrid","fa":"اتلتیکو مادرید"},"home":true},{"date":"2027-02-14","utc":"2027-02-14T20:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Villarreal","fa":"ویارئال"},"home":false},{"date":"2027-02-21","utc":"2027-02-21T20:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Levante","fa":"لوانته"},"home":true},{"date":"2027-02-28","utc":"2027-02-28T20:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Athletic Club","fa":"اتلتیک بیلبائو"},"home":false},{"date":"2027-03-07","utc":"2027-03-07T20:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Real Betis","fa":"رئال بتیس"},"home":true},{"date":"2027-03-14","utc":"2027-03-14T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Deportivo","fa":"دپورتیوو لاکرونیا"},"home":true},{"date":"2027-03-21","utc":"2027-03-21T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Rayo Vallecano","fa":"رایو وایکانو"},"home":false},{"date":"2027-04-04","utc":"2027-04-04T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Sevilla","fa":"سویا"},"home":true},{"date":"2027-04-11","utc":"2027-04-11T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Racing Santander","fa":"راسینگ سانتاندر"},"home":false},{"date":"2027-04-18","utc":"2027-04-18T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Espanyol","fa":"اسپانیول"},"home":true},{"date":"2027-04-21","utc":"2027-04-21T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Celta Vigo","fa":"سلتا ویگو"},"home":false},{"date":"2027-05-02","utc":"2027-05-02T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Osasuna","fa":"اوساسونا"},"home":true},{"date":"2027-05-09","utc":"2027-05-09T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Real Madrid","fa":"رئال مادرید"},"home":false},{"date":"2027-05-16","utc":"2027-05-16T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Real Sociedad","fa":"رئال سوسیداد"},"home":false},{"date":"2027-05-23","utc":"2027-05-23T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Málaga","fa":"مالاگا"},"home":true},{"date":"2027-05-30","utc":"2027-05-30T18:00Z","comp":{"en":"La Liga","fa":"لالیگا"},"opp":{"en":"Getafe","fa":"ختافه"},"home":false}],"f1last":{"season":"2026","race":{"en":"Abu Dhabi Grand Prix","fa":"گرندپری ابوظبی"},"place":{"en":"Abu Dhabi, UAE","fa":"ابوظبی، امارات"},"date":"2026-12-06","winner":{"en":"Max Verstappen","fa":"مکس وستاپن"},"team":{"en":"Red Bull","fa":"رد بول"}},"volley":{"updated":"2026-12-24","league":{"en":"SuperLega","fa":"سوپرلگا"},"last":{"date":"2026-12-20","event":{"en":"FIVB Men's Club World Championship","fa":"قهرمانی باشگاه‌های جهان والیبال"},"title":{"en":"Perugia are Club World Champions 🏆","fa":"پروجا قهرمان باشگاه‌های جهان شد 🏆"},"detail":{"en":"Sir Susa Perugia won the FIVB Men's Club World Championship.","fa":"پروجا فاتح مسابقات قهرمانی باشگاه‌های جهان شد."}},"stage":{"en":"Round 11","fa":"هفته ۱۱"},"results":[{"home":{"en":"Perugia","fa":"پروجا"},"away":{"en":"Lube Civitanova","fa":"لوبه چویتانووا"},"score":"3-0","sets":"25-20 · 25-23 · 25-21"},{"home":{"en":"Verona","fa":"ورونا"},"away":{"en":"Padova","fa":"پادوا"},"score":"3-1","sets":"25-15 · 22-25 · 28-26 · 25-23"},{"home":{"en":"Trentino","fa":"ترنتینو"},"away":{"en":"Monza","fa":"مونزا"},"score":"3-2","sets":"25-19 · 25-18 · 26-28 · 21-25 · 15-9"},{"home":{"en":"Modena","fa":"مودنا"},"away":{"en":"Prata","fa":"پراتا"},"score":"3-0","sets":"25-23 · 25-22 · 25-13"},{"home":{"en":"Milano","fa":"میلان"},"away":{"en":"Piacenza","fa":"پیاچنزا"},"score":"0-3","sets":"22-25 · 30-32 · 23-25"},{"home":{"en":"Cisterna","fa":"چیسترنا"},"away":{"en":"Cuneo","fa":"کونئو"},"score":"3-0","sets":"25-22 · 25-21 · 28-26"}],"next":{"date":"2026-12-20","utc":"2026-12-20T15:00:00Z","home":{"en":"Trentino","fa":"ترنتینو"},"away":{"en":"Cuneo","fa":"کونئو"}}}}</script>
 
 <footer class="foot">
   <div class="foot-in glass-flat">
     <div class="foot-brand">
-      <a class="brand" href="index.html" aria-label="Amirhossein Zarei">AZ</a>
-      <p>&copy; 2026 Amirhossein Zarei 🩺💻🎹</p>
+      <a class="brand" href="contact/index.html" aria-label="Amirhossein Zarei — contact me"><img src="images/profile.webp" alt="" width="40" height="40" decoding="async"></a>
+      <p>&copy; 2026 Amirhossein Zarei</p>
     </div>
-    <nav class="foot-nav" aria-label="Pages"><a href="index.html">Home</a><a href="work/index.html">🧩 Work</a><a href="services/index.html">🧰 Services</a><a href="contact/index.html">✉️ Contact</a></nav>
+    <nav class="foot-nav" aria-label="Pages"><a href="index.html">Home</a><a href="work/index.html">Work</a><a href="services/index.html">Services</a><a href="contact/index.html">Contact</a></nav>
     <ul class="foot-social" aria-label="Social links"><li><a href="https://t.me/ahz_785" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a></li><li><a href="https://ble.ir/ahz_785" target="_blank" rel="noopener" aria-label="Bale" title="Bale"><svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11.425 23.987a12.218 12.218 0 0 1-2.95-.514 6.578 6.578 0 0 0-.336-.116C4.936 22.303 2.22 19.763.913 16.599a11.92 11.92 0 0 1-.9-4.063C.005 12.377.001 10.246 0 6.74 0 .71-.005 1.137.07.903.23.394.673.05 1.224.005c.421-.034.7.088 1.603.699.562.38 1.119.78 1.796 1.289.315.237.353.261.376.247l.35-.23c.58-.381 1.11-.677 1.7-.945A11.913 11.913 0 0 1 9.766.21a11.19 11.19 0 0 1 2.041-.2c1.14-.016 2.077.091 3.152.36 3.55.888 6.538 3.411 8.028 6.78.492 1.113.845 2.43.945 3.522.033.366.039.43.053.611.008.105.015.406.015.669 0 .783-.065 1.57-.169 2.064a5.474 5.474 0 0 0-.046.26c-.056.378-.214.987-.399 1.535-.205.613-.367.999-.684 1.633a11.95 11.95 0 0 1-2.623 3.436c-.44.396-.829.705-1.26 1.003-.647.445-1.307.812-2.039 1.134-.6.265-1.44.539-2.101.686a11.165 11.165 0 0 1-1.178.202 12.28 12.28 0 0 1-2.076.082zm-.61-5.92c.294-.06.678-.209.864-.337.144-.099.428-.376 2.064-2.013a161.8 161.8 0 0 1 1.764-1.753c.017 0 1.687-1.67 1.687-1.689 0-.02 1.64-1.648 1.661-1.648.01 0 .063-.047.118-.106.467-.495.682-.957.716-1.547.026-.433-.06-.909-.217-1.196a2.552 2.552 0 0 0-.983-1.024c-.281-.163-.512-.233-.888-.27-.306-.031-.688 0-.948.075-.243.07-.603.274-.853.481-.042.035-1.279 1.265-2.748 2.733l-2.671 2.67-1.093-1.09c-.6-.6-1.12-1.114-1.155-1.142a2.419 2.419 0 0 0-1.338-.51c-.404-.013-.91.09-1.224.25a2.89 2.89 0 0 0-.659.526c-.108.12-.287.357-.29.385-.003.03-.009.044-.065.16a2.312 2.312 0 0 0-.224.91c-.011.229-.01.265.019.491.045.353.24.781.51 1.115.05.063.97.992 2.044 2.064 1.507 1.505 1.98 1.97 2.074 2.039.327.24.683.388 1.101.456.182.03.5.016.734-.03z"/></svg></a></li><li><a href="https://eitaa.com/ahz_785" target="_blank" rel="noopener" aria-label="Eitaa" title="Eitaa"><svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M5.968 23.942a6.624 6.624 0 0 1-2.332-.83c-1.62-.929-2.829-2.593-3.217-4.426-.151-.717-.17-1.623-.15-7.207C.288 5.47.274 5.78.56 4.79c.142-.493.537-1.34.823-1.767C2.438 1.453 3.99.445 5.913.08c.384-.073.94-.08 6.056-.08 6.251 0 6.045-.009 7.066.314a6.807 6.807 0 0 1 4.314 4.184c.33.937.346 1.087.369 3.555l.02 2.23-.391.268c-.558.381-1.29 1.06-2.316 2.15-1.182 1.256-2.376 2.42-2.982 2.907-1.309 1.051-2.508 1.651-3.726 1.864-.634.11-1.682.067-2.302-.095-.553-.144-.517-.168-.726.464a6.355 6.355 0 0 0-.318 1.546l-.031.407-.146-.03c-1.215-.241-2.419-1.285-2.884-2.5a3.583 3.583 0 0 1-.26-1.219l-.016-.34-.309-.284c-.644-.59-1.063-1.312-1.195-2.061-.212-1.193.34-2.542 1.538-3.756 1.264-1.283 3.127-2.29 4.953-2.68.658-.14 1.818-.177 2.403-.075 1.138.198 2.067.773 2.645 1.639.182.271.195.31.177.555a.812.812 0 0 1-.183.493c-.465.651-1.848 1.348-3.336 1.68-2.625.585-4.294-.142-4.033-1.759.026-.163.04-.304.031-.313-.032-.032-.293.104-.575.3-.479.334-.903.984-1.05 1.607-.036.156-.05.406-.034.65.02.331.053.454.192.736.092.186.275.45.408.589l.24.251-.096.122a4.845 4.845 0 0 0-.677 1.217 3.635 3.635 0 0 0-.105 1.815c.103.461.421 1.095.739 1.468.242.285.797.764.886.764.024 0 .044-.048.044-.106.001-.23.184-.973.326-1.327.423-1.058 1.351-1.96 2.82-2.74.245-.13.952-.47 1.572-.757 1.36-.63 2.103-1.015 2.511-1.305 1.176-.833 1.903-2.065 2.14-3.625.086-.57.086-1.634 0-2.207-.368-2.438-2.195-4.096-4.818-4.37-2.925-.307-6.648 1.953-8.942 5.427-1.116 1.69-1.87 3.565-2.187 5.443-.123.728-.169 2.08-.093 2.75.193 1.704.822 3.078 1.903 4.156a6.531 6.531 0 0 0 1.87 1.313c2.368 1.13 4.99 1.155 7.295.071.996-.469 1.974-1.196 3.023-2.25 1.02-1.025 1.71-1.88 3.592-4.458 1.04-1.423 1.864-2.368 2.272-2.605l.15-.086-.019 3.091c-.018 2.993-.022 3.107-.123 3.561-.6 2.678-2.54 4.636-5.195 5.242l-.468.107-5.775.01c-4.734.008-5.85-.002-6.19-.056z"/></svg></a></li><li><a href="https://instagram.com/ahz_785" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm5.2-3.2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z"/></svg></a></li><li><a href="https://www.linkedin.com/in/ahz785/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 594">
 <path d="M298.29 593.91C297.43 593.91 296.57 593.91 295.71 593.91C292.72 592.5 288.88 593.27 285.61 593.16C278.74 592.92 271.82 592.59 264.99 591.8C246.63 589.67 228.59 585.88 210.87 580.79C133.96 558.68 62.22 497.74 29.24 424.48C17.58 398.6 8.06 371.52 4.12 343.25C2.78 333.67 1.49 324.02 1.02 314.36C0.84 310.43 2.11 303.77 0.09 300.44C0.09 298.15 0.09 295.85 0.09 293.56C2.1 290.26 0.83 280.19 1.22 275.85C2.47 261.76 4.08 247.48 7.27 233.67C15.66 197.36 30.1 163.81 50.3 132.48C113.09 35.11 236.06 -15.73 349.34 5.17C406.86 15.78 460.26 42.92 502.64 83.48C592.8 169.77 616.8 301.36 568.77 415.56C547.53 466.05 510.16 509.31 465.64 540.82C433.02 563.92 394.17 580.48 354.92 587.81C342.61 590.11 330.12 591.9 317.61 592.8C312.37 593.18 302.73 591.82 298.29 593.91ZM142.07 194.88C143.66 196.49 145.26 198.09 146.85 199.7C150.7 204.06 159.09 207.92 164.89 207.94C168.89 207.94 172.89 207.94 176.89 207.94C191.3 207.39 206.6 192.06 207.94 177.89C209.07 172.89 208.98 168.25 207.94 163.25C207.44 156.48 202.98 149.5 198.4 144.71C182.24 127.79 154.43 129.21 140.29 148.12C131.91 159.33 130.85 174.86 136.87 187.29C138.09 189.8 139.79 193.27 142.07 194.88ZM210.1 234.57C204.61 232.62 197.03 233.89 191.22 233.89C178.02 233.89 164.82 233.89 151.62 233.89C148.71 233.89 135.01 233.08 133.63 234.82C132.18 236.66 133 245.5 133 248.18C133 260.47 133 272.77 133 285.07C133 328.1 133 371.14 133 414.17C133 425.38 133 436.59 133 447.81C133 450.8 131.72 457.81 133.54 460.19C135.21 462.39 148.93 461.39 152.16 461.39C164.82 461.39 177.48 461.39 190.13 461.39C196.54 461.39 203.91 462.41 210.1 460.7C210.1 385.32 210.1 309.95 210.1 234.57ZM460.91 306.49C460.66 304.34 460.42 302.19 460.17 300.04C459.89 291.75 456.93 283.49 453.29 276.11C437.58 244.35 399.73 226.24 365.02 236.26C350.91 240.33 337.87 246.77 326.47 256.26C321.19 260.66 316.93 266.27 311.65 270.57C311.26 258.58 310.88 246.6 310.5 234.62C306.44 232.37 298.39 233.89 293.75 233.89C279.82 233.89 265.9 233.89 251.98 233.89C249.08 233.89 235.49 233.06 234.29 235.11C232.59 238 233.89 244.83 233.89 248.18C233.89 259.57 233.89 270.96 233.89 282.35C233.89 324.48 233.89 366.62 233.89 408.75C233.89 421.22 233.89 433.7 233.89 446.18C233.89 448.86 233.05 458.39 234.4 460.21C235.97 462.34 248.93 461.39 251.98 461.39C265.72 461.39 279.46 461.39 293.2 461.39C298.22 461.39 306.08 462.9 310.56 460.5C312.41 455.26 311.09 437.56 311.09 430.99C311.09 409.47 311.09 387.95 311.09 366.44C311.09 360.98 309.85 342.67 311.2 338.67C312.9 333.62 326.42 320.2 330.83 316.43C339.46 309.03 351.14 297.88 363.58 299.15C372.47 300.06 382.01 309.19 383.53 318.16C384.76 325.35 383.65 333.64 383.65 340.94C383.65 368.61 383.65 396.27 383.65 423.94C383.65 432.07 383.65 440.21 383.65 448.35C383.65 452.36 382.98 456.97 384.34 460.78C389.98 462.61 397.41 461.39 403.32 461.39C416.52 461.39 429.72 461.39 442.92 461.39C445.89 461.39 459.48 462.35 460.67 459.89C462.18 456.8 461 450.68 461 447.26C461 437.14 461 427.01 461 416.88C461 392.47 461 368.06 461 343.65C461 331.34 461.71 318.78 460.91 306.49Z" fill="currentColor" fill-rule="evenodd" stroke="none" stroke-width="0.25" stroke-linejoin="round"/>
 <path d="M207.94 163.25C208.98 168.25 209.07 172.89 207.94 177.89C207.94 173.01 207.94 168.13 207.94 163.25ZM142.07 194.88C143.66 196.49 145.26 198.09 146.85 199.7C145.26 198.09 143.66 196.49 142.07 194.88ZM164.89 207.94C168.89 207.94 172.89 207.94 176.89 207.94C172.89 207.94 168.89 207.94 164.89 207.94ZM460.17 300.04C460.42 302.19 460.66 304.34 460.91 306.49C459.36 305.08 459.93 301.98 460.17 300.04Z" fill="currentColor" fill-rule="evenodd" stroke="none" stroke-width="0.25" stroke-linejoin="round"/>
-</svg></a></li><li><a href="https://github.com/ahz785" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a></li></ul>
+</svg></a></li><li><a href="https://github.com/ahz785" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a></li><li><a href="mailto:amirhzarei785@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.4 2L12 12.6 19.6 7H4.4ZM20 8.7l-7.4 5.4a1 1 0 0 1-1.2 0L4 8.7V17h16V8.7Z"/></svg></a></li></ul>
+      <div class="foot-bottom">
+        <div class="foot-clock" data-clock data-locale="en-GB" aria-label="Tehran time">
+  <p class="mc-zone"><i class="mc-dot" aria-hidden="true"></i><span dir="ltr">Asia/Tehran</span></p>
+  <p class="mc-time" data-clock-time aria-live="off">--:--:--</p>
+  <dl class="mc-dates">
+    <div><dt>Persian date</dt><dd data-clock-jalali>—</dd></div>
+    <div><dt>Gregorian date</dt><dd data-clock-gregorian>—</dd></div>
+  </dl></div>
+      </div>
   </div>
 </footer>
+
+<button class="to-top" type="button" data-top aria-label="Back to top" title="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6.5 11.5 12 6l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
 </body>
 </html>
