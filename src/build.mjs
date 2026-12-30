@@ -1,7 +1,7 @@
 // Static site generator. Usage (from the project root):  node src/build.mjs
 // Reads src/content/en.mjs and fa.mjs and writes every page (both languages),
 // 404.html, sitemap.xml and robots.txt. No dependencies.
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
@@ -644,9 +644,13 @@ function document_(lang, key) {
   <meta property="og:title" content="${esc(meta.title)}">
   <meta property="og:description" content="${esc(meta.description)}">
   <meta property="og:url" content="${url}">
-  <meta property="og:image" content="${SITE}/images/og.png">
+  <meta property="og:image" content="${SITE}/images/repo-cover.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
   <meta property="og:locale" content="${isFa ? "fa_IR" : "en_US"}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${SITE}/images/repo-cover.webp">
   <link rel="icon" href="${rel}images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="${rel}images/apple-touch-icon.png">
 ${fonts.map((f) => `  <link rel="preload" href="${rel}fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join("\n")}
@@ -736,7 +740,7 @@ const notFound = `<!doctype html>
   <style>
     /* self-contained on purpose: this file is served at any depth, so it can't rely on relative paths */
     @font-face{font-family:"Bricolage Grotesque";src:url("/fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");font-weight:200 800;font-display:swap}
-    @font-face{font-family:"Estedad";src:url("/fonts/estedad.woff2") format("woff2"),url("/fonts/estedad.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+    @font-face{font-family:"Estedad";src:url("/fonts/estedad.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
     :root{color-scheme:dark;--bg:#061326;--ink:#e6f0ff;--ink2:#a9bcd8;--card:rgba(125,185,255,.07);--line:rgba(185,225,255,.09);--a2:#38bdf8;--a3:#4f8ff7;--a4:#60a5fa;--a5:#22d3ee;--snow-rgb:214,238,255;--snow-acc-rgb:214,238,255;--snow-shadow:rgba(0,8,25,.58)}
     :root[data-theme="light"]{color-scheme:light;--bg:#eef5fd;--ink:#0b1b36;--ink2:#3f5475;--card:rgba(255,255,255,.62);--line:rgba(11,34,74,.09);--a2:#0284c7;--a3:#3b82f6;--a4:#60a5fa;--a5:#0891b2;--snow-rgb:135,170,215;--snow-acc-rgb:255,255,255;--snow-shadow:rgba(34,72,130,.32)}
     @media (prefers-color-scheme:light){:root:not([data-theme]){color-scheme:light;--bg:#eef5fd;--ink:#0b1b36;--ink2:#3f5475;--card:rgba(255,255,255,.62);--line:rgba(11,34,74,.09);--a2:#0284c7;--a3:#3b82f6;--a4:#60a5fa;--a5:#0891b2;--snow-rgb:135,170,215;--snow-acc-rgb:255,255,255;--snow-shadow:rgba(34,72,130,.32)}}
@@ -793,12 +797,15 @@ const out = async (rel, data) => {
 };
 const today = new Date().toISOString().slice(0, 10);
 const urls = [];
+const PAGES = [];
 for (const lang of ["en", "fa"]) {
   for (const key of Object.keys(ROUTES)) {
     let html = document_(lang, key);
     if (lang === "fa") html = fixBidi(html);
-    await out(`${PREFIX[lang]}${ROUTES[key]}index.html`, html);
+    const file = `${PREFIX[lang]}${ROUTES[key]}index.html`;
+    await out(file, html);
     urls.push(key);
+    PAGES.push(file);
   }
 }
 await out("404.html", notFound);
@@ -825,4 +832,22 @@ ${sm}
 `
 );
 await out("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+
+/* ---------- self-check: every local file a page points at must exist ---------- */
+/* Guards against exactly the case of deleting/renaming an image and forgetting a reference. */
+const refRe = /(?<![A-Za-z0-9._/:-])(?:\.\.\/)*(?:images|audio|fonts|data|css|js)\/[A-Za-z0-9_./-]+\.[A-Za-z0-9]+/g;
+const pages = [...PAGES, "404.html", "css/style.css", "js/main.js"];
+for (const page of pages) {
+  const file = path.join(ROOT, page);
+  if (!existsSync(file)) continue;
+  const body = readFileSync(file, "utf8");
+  const dir = path.dirname(file);
+  const broken = [...new Set([...body.matchAll(refRe)].map((m) => m[0]))].filter(
+    (ref) => !existsSync(path.resolve(dir, ref))
+  );
+  if (broken.length) {
+    console.error(`BROKEN ${page}: ${broken.join(", ")}`);
+    process.exitCode = 1;
+  }
+}
 console.log(`built ${keys.length * 2} pages + 404.html, sitemap.xml, robots.txt`);

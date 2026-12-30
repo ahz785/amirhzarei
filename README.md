@@ -60,6 +60,9 @@ src/build.mjs                             سازنده‌ی صفحه‌ها
 
 نسخه‌ی انگلیسی: `Designed by <a href="https://amirhzarei.ir" rel="noopener">Amirhossein Zarei</a>`
 
-## ساخت دوباره‌ی تصویر اشتراک‌گذاری
+## تصویر کاور / اشتراک‌گذاری (og:image)
 
-`images/og.png` (1200×630) از `src/og.html` ساخته شده و `images/apple-touch-icon.png` از `src/icon.html`. اگر اسم یا شعار را عوض کردی، آن فایل را ویرایش کن و دوباره از آن اسکرین‌شات بگیر.
+- `images/repo-cover.webp` (1280×640، سبک) هم کاور گیت‌هاب است و هم `og:image` / `twitter:image` همه‌ی صفحه‌ها (از `src/build.mjs` تزریق می‌شود).
+- برای ساختن دوباره‌اش `src/repo-cover.html` را در مرورگر باز کن (پنجره 1280×640) و اسکرین‌شات بگیر، بعد با ffmpeg/هر ابزار دیگر به webp تبدیل کن:
+  `ffmpeg -i cover.png -c:v libwebp -quality 88 images/repo-cover.webp`
+- `images/apple-touch-icon.png` از `src/icon.html` ساخته می‌شود.
